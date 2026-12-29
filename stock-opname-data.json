@@ -1,6 +1,6 @@
 {
   "version": "stock_opname",
-  "exportedAt": "2026-12-29T00:57:43.710Z",
+  "exportedAt": "2026-12-29T01:52:07.405Z",
   "settings": {
     "appTitle": "Stock Opname",
     "receiptHeaderTitle": "RUMI WAREHOUS",
@@ -48,6 +48,32 @@
         "change": 0,
         "note": "",
         "pic": "",
+        "proofPhoto": ""
+      },
+      {
+        "id": "trx_1798509124114_427",
+        "invoiceNo": "TRX-20261229-002",
+        "dayIdx": 28,
+        "dateLabel": "29 Des 2026",
+        "time": "08.52.04",
+        "items": [
+          {
+            "id": "p_1_0_1798325834808",
+            "no": 1,
+            "name": "Mie Ramen Reguler ( 85gr )",
+            "unit": "Pcs",
+            "price": 2000,
+            "qty": 130
+          }
+        ],
+        "subtotal": 260000,
+        "discount": 0,
+        "total": 260000,
+        "paymentMethod": "Tunai",
+        "paid": 260000,
+        "change": 0,
+        "note": "Palagan",
+        "pic": "Ramos",
         "proofPhoto": ""
       }
     ],
@@ -123,7 +149,7 @@
           0,
           0,
           0,
-          90,
+          220,
           0,
           0
         ]
