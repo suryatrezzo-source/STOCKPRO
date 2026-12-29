@@ -1,6 +1,6 @@
 {
   "version": "stock_opname",
-  "exportedAt": "2026-12-29T00:48:00.070Z",
+  "exportedAt": "2026-12-29T00:57:19.982Z",
   "settings": {
     "appTitle": "Stock Opname",
     "receiptHeaderTitle": "RUMI WAREHOUS",
@@ -33,7 +33,7 @@
         "unit": "Pcs",
         "initialStock": 0,
         "physicalStock": 0,
-        "price": 0,
+        "price": 2000,
         "inDays": [
           0,
           0,
