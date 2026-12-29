@@ -1,6 +1,6 @@
 {
   "version": "stock_opname",
-  "exportedAt": "2026-12-29T11:07:42.183Z",
+  "exportedAt": "2026-12-29T11:08:08.724Z",
   "settings": {
     "appTitle": "STOCKPRO",
     "receiptHeaderTitle": "RUMI WAREHOUS",
@@ -95,7 +95,7 @@
           0,
           0,
           0,
-          1250,
+          100,
           0,
           0
         ]
@@ -18518,58 +18518,6 @@
         "change": 0,
         "note": "Yu",
         "pic": "Po",
-        "proofPhoto": ""
-      },
-      {
-        "id": "trx_1798542077885_917",
-        "invoiceNo": "TRX-20261229-002",
-        "dayIdx": 28,
-        "dateLabel": "29 Des 2026",
-        "time": "18.01.17",
-        "items": [
-          {
-            "id": "p_1_0_1798541767889",
-            "no": 1,
-            "name": "Mie Ramen Reguler ( 85gr )",
-            "unit": "Pcs",
-            "price": 2000,
-            "qty": 150
-          }
-        ],
-        "subtotal": 300000,
-        "discount": 0,
-        "total": 300000,
-        "paymentMethod": "Tunai",
-        "paid": 300000,
-        "change": 0,
-        "note": "",
-        "pic": "Po",
-        "proofPhoto": ""
-      },
-      {
-        "id": "trx_1798542440368_86",
-        "invoiceNo": "TRX-20261229-003",
-        "dayIdx": 28,
-        "dateLabel": "29 Des 2026",
-        "time": "18.07.20",
-        "items": [
-          {
-            "id": "p_1_0_1798541767889",
-            "no": 1,
-            "name": "Mie Ramen Reguler ( 85gr )",
-            "unit": "Pcs",
-            "price": 2000,
-            "qty": 1000
-          }
-        ],
-        "subtotal": 2000000,
-        "discount": 0,
-        "total": 2000000,
-        "paymentMethod": "Tunai",
-        "paid": 2000000,
-        "change": 0,
-        "note": "",
-        "pic": "",
         "proofPhoto": ""
       }
     ]
