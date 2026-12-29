@@ -3,8 +3,7 @@
 **Versi:** `v15.66` (`29 Des 2026`)  
 **Pengembang:** **SURYO LABS** ([Instagram](https://www.instagram.com/soerya.09))  
 **Repositori:** `suryatrezzo-source/STOCKPRO`  
-**Hak Cipta:** © 2026 SURYO LABS (*All Rights Reserved*) — lihat [HAK\_CIPTA.md]([https://www.google.com/search?q=./HAK_CIPTA.md](https://github.com/suryatrezzo-source/STOCKPRO/blob/main/Hak%20Cipta.md))
-
+**Hak Cipta:** © 2026 SURYO LABS (*All Rights Reserved*) — lihat [HAK\_CIPTA.md]([[https://www.google.com/search?q=./HAK_CIPTA.md]
 Aplikasi web **single-file HTML** tanpa *build step* untuk pencatatan **Stok Masuk**, **Stok Keluar**, **Stock Opname**, **Stok Mingguan**, serta **POS / Kasir** dengan sinkronisasi cloud (**Database Online Sync** via GitHub REST API).
 
 ---
